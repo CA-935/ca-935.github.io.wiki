@@ -49,8 +49,8 @@ In this article, we went over the following topics:
 
 [This video](https://www.youtube.com/watch?v=uUuTYDg9XoI) summarizes this article's topics.
 
-## Further Reading
+## Further Reading (highly recommended!... seriously!)
 Want to learn more about Git and GitHub? Check out the following resources below:
-* [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
 * [Git Handbook](https://guides.github.com/introduction/git-handbook/)
+* [Git Basics](https://git-scm.com/book/en/v2/Getting-Started-Git-Basics)
 * [Git Documentation](https://git-scm.com/doc)
