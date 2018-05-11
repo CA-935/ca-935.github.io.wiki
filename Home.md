@@ -8,7 +8,6 @@ Welcome to the first step in managing the unit website! This wiki is designed to
 3. Edit current pages and create new pages
 4. Test new changes
 5. Post new articles
-6. Push changes to production
 
 At a glance, everything may look really complex but the wiki explain everything thoroughly. Feel free to look back at any page in the wiki at any point in time. Before we get started, go through all of the challenges listed on [this website](https://try.github.io/levels/1/challenges/1). Try to type in and understand all of the commands instead of copy and pasting.
 
