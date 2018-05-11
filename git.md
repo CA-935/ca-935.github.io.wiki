@@ -38,7 +38,7 @@ Different commands allow git to do a variety of functions like cloning a remote 
 Now what does GitHub do? GitHub serves as the remote directory for the website. Everything located on here is reflected onto the actual unit website. It also allows you to see things such as changes clearly and easily.
 
 ## Why is it important?
-We use git and GitHub because we are committed to create a free and open source website which can be drawn upon by other JROTC units to improve their own websites. Additionally, git allows our staff to collaborate on creating and maintaining a user-friendly website to display information to our corps. These two services offer a unique learning experience for our cadets so they can improve their own technological knowledge. 
+We use git and GitHub because we are committed to creating a free and open source website which can be drawn upon by other JROTC units to improve their own websites. Additionally, git allows our staff to collaborate on creating and maintaining a user-friendly website to display information to our corps. These two services offer a unique learning experience for our cadets so they can improve their own technological knowledge. 
 
 ## Summary
 In this article, we went over the following topics:
