@@ -47,7 +47,7 @@ In this article, we went over the following topics:
 * What is GitHub?
 * Why is it important?
 
-[This video](https://www.youtube.com/watch?v=uUuTYDg9XoI) summarizes this article's topics.
+[This video](https://www.youtube.com/watch?v=uUuTYDg9XoI) further summarizes everything we went through in this article.
 
 ## Further Reading (highly recommended!... seriously!)
 Want to learn more about Git and GitHub? Check out the following resources below:
