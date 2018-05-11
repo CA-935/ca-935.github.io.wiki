@@ -11,6 +11,6 @@ Welcome to the first step in managing the unit website! This wiki is designed to
 
 At a glance, everything may look really complex but the wiki explain everything thoroughly. Feel free to look back at any page in the wiki at any point in time. Before we get started, go through all of the challenges listed on [this website](https://try.github.io/levels/1/challenges/1). Try to type in and understand all of the commands instead of copy and pasting.
 
-Once you have completed the challenge, click [[this link|git]] to continue.
+Once you have completed the challenge, click [[this link|Git and GitHub]] to continue.
 ## Acknowledgements
 This website and documentation was created by Technology CC & SGT of SY 2017-2018 with minor contributions by Public Affairs staff. It is maintained by the Technology Staff.
