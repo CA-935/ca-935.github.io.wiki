@@ -28,7 +28,7 @@ Different commands allow git to do a variety of functions like cloning a remote 
 
 `git add .` - Stages all changes and new additions in your project directory.
 
-`git commit <parameter>` saves the snapshot made in `git add` to the project history. This command is usually accompanied by the `-m` parameter to denote a "commit message" which describes the changes you have made. Generally, these commits are a short and describe clearly what you have changed.
+`git commit <parameter>` saves the snapshot made in `git add` to the project history. This command is usually accompanied by the `-m` parameter to denote a "commit message" which describes the changes you have made. Generally, these commits are a short and describe clearly what you have changed. You should always add a commit message so others can understand what you have done in your commit.
 
 `git commit -m "Added unit photo"`
 
