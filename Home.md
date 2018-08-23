@@ -13,4 +13,4 @@ At a glance, everything may look really complex but the wiki explain everything 
 
 Once you have completed the challenge, click [[this link|Git and GitHub]] to continue.
 ## Acknowledgements
-This website and documentation was created by Technology CC & SGT of SY 2017-2018 with minor contributions by Public Affairs staff. It is maintained by the Technology Staff.
+This website and documentation was created by Technology CC & SGT of SY 2017-2018 with minor contributions by Public Affairs staff. It is maintained by the Technology Staff of Scripps Ranch High School's CA-935th AFJROTC.
